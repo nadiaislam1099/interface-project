@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Safe Her</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>♡ Safe Her</h1>
+    <p>Safety • Support • Emergency</p>
+
+
+    <!-- Login -->
+
+    <div id="login">
+
+        <h2>Welcome Back</h2>
+
+        <input id="email" type="email"
+               placeholder="Email Address">
+
+        <input id="password" type="password"
+               placeholder="Password">
+
+        <button onclick="loginUser()">Login →</button>
+
+        <small id="loginMsg"></small>
+
+        <p class="newAccount">
+            Don't have an account?
+            <span onclick="showRegister()">
+                Login to a New Account
+            </span>
+        </p>
+
+    </div>
+
+
+    <!-- New Account -->
+
+    <div id="register" class="hide">
+
+        <h2>Create New Account</h2>
+
+        <input id="newName"
+               placeholder="01  Full Name">
+
+        <input id="newEmail" type="email"
+               placeholder="02  Email Address">
+
+        <input id="newPassword" type="password"
+               placeholder="03  Password">
+
+        <input id="confirmPassword" type="password"
+               placeholder="04  Confirm Password">
+
+        <button onclick="createAccount()">
+            Create Account →
+        </button>
+
+        <small id="registerMsg"></small>
+
+        <p class="newAccount">
+            Already have an account?
+            <span onclick="showLogin()">
+                Login Here
+            </span>
+        </p>
+
+    </div>
+
+
+    <!-- Personal Information -->
+
+    <div id="info" class="hide">
+
+        <h2>Personal Information</h2>
+
+        <input id="name"
+               placeholder="01  Full Name">
+
+        <input id="phone"
+               placeholder="02  Phone Number">
+
+        <input id="address"
+               placeholder="03  Home Address">
+
+        <input id="emergency"
+               placeholder="04  Emergency Contact">
+
+        <button onclick="saveInfo()">
+            Save Information ✓
+        </button>
+
+        <small id="saveMsg"></small>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
