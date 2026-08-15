@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f6edf2;
+}
+
+.box {
+    width: 400px;
+    margin: 80px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #ddd;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #8e3a67;
+}
+
+p {
+    text-align: center;
+    color: #999;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 9px 0;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 7px;
+    background: #8e3a67;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6d2b50;
+}
+
+small {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    color: #8e3a67;
+}
+
+.hide {
+    display: none;
+}
+
+.newAccount {
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.newAccount span {
+    color: #8e3a67;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.newAccount span:hover {
+    text-decoration: underline;
+}
